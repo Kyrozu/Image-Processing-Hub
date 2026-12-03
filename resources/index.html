@@ -1,11 +1,24 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-</head>
-<body>
-    <!-- layout(header + sidebar + content). if not login redirect login page -->
-</body>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <div class="grid grid-cols-8 gap-4">
+      <div class="col-span-2">
+        <aside id="sidebar"></aside>
+      </div>
+      <div class="col-span-6">
+        <header>
+          <h1>something something</h1>
+        </header>
+        <main></main>
+      </div>
+    </div>
+
+    <script src="scripts/index.js"></script>
+  </body>
 </html>
