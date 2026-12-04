@@ -17,8 +17,8 @@
         --color-ink: #1a2433;
         --color-navy: #0b3a8c;
         --color-sky-50: #eef9ff;
-        --color-sky-100: #C5EDFF;
-        --color-sky-200: #99D8FF;
+        --color-sky-100: #c5edff;
+        --color-sky-200: #99d8ff;
       }
     </style>
   </head>
@@ -42,44 +42,8 @@
     <!-- Main -->
     <main class="flex items-center justify-center px-4 py-10 md:px-8">
       <div class="grid w-full max-w-5xl overflow-hidden rounded-2xl border border-navy md:grid-cols-2">
-        <!-- Sign-in form -->
-        <section class="bg-sky-50 px-8 py-10 md:px-12">
-          <h1 class="text-4xl font-semibold">Welcome back</h1>
-          <p class="mt-2 text-base text-navy">Sign in to your POTOKUH workspace.</p>
-
-          <form id="loginForm" class="mt-9" onsubmit="event.preventDefault()">
-            <div>
-              <label for="email" class="mb-2 block text-sm font-medium">Email address</label>
-              <input id="email" type="email" autocomplete="email" placeholder="you@example.com" class="h-12 w-full rounded-lg border border-navy bg-white px-4 text-base text-navy outline-none focus:ring-2 focus:ring-brand/40" />
-            </div>
-
-            <div class="mt-6">
-              <label for="password" class="mb-2 block text-sm font-medium">Password</label>
-              <div class="relative">
-                <input id="password" type="password" autocomplete="current-password" placeholder="Enter your password" class="h-12 w-full rounded-lg border border-navy bg-white pl-4 pr-16 text-base text-navy outline-none focus:ring-2 focus:ring-brand/40" />
-                <button type="button" id="toggle" class="absolute inset-y-0 cursor-pointer right-4 text-xs font-semibold text-brand hover:underline">Show</button>
-              </div>
-            </div>
-
-            <div class="mt-4 flex items-center justify-between text-sm">
-              <!-- TODO: Remember me checkbox -->
-              <label class="flex cursor-pointer items-center gap-2 text-navy">
-                <input type="checkbox" class="h-4 w-4 rounded border-navy" />
-                Remember me
-              </label>
-              <!-- TODO: forgot password link -->
-              <a href="#" class="font-semibold text-brand hover:underline">Forgot password?</a>
-            </div>
-
-            <button type="submit" class="mt-9 h-12 w-full rounded-lg bg-brand text-base font-semibold text-white transition hover:bg-brand/90 hover:ring-2 hover:ring-brand/50">Sign in</button>
-          </form>
-
-          <p class="mt-6 text-center text-sm text-navy">
-            Don’t have an account ?
-            <!-- TODO: Create account link -->
-            <a href="#" class="ml-1 font-semibold text-brand hover:underline">Create an account</a>
-          </p>
-        </section>
+        <!-- Sign-in + Register form area -->
+        <section id="content" class="bg-sky-50 px-8 py-10 md:px-12"></section>
 
         <!-- TODO: Dummy Showcase Carousel -->
         <aside class="hidden flex-col justify-center bg-sky-100 px-10 md:flex">
