@@ -1,0 +1,37 @@
+<h1 class="text-4xl font-semibold">Create your account</h1>
+
+<form id="signupForm" class="mt-5" onsubmit="event.preventDefault()">
+  <div class="mt-5">
+    <label for="email" class="mb-2 block text-sm font-medium">Email address</label>
+    <input id="email" type="email" autocomplete="email" placeholder="you@example.com" class="h-12 w-full rounded-lg border border-navy bg-white px-4 text-navy outline-none focus:ring-2 focus:ring-brand/40" />
+
+    <!-- TODO: Email validation -->
+    <p id="emailError" class="mt-2 hidden text-sm text-red-600">Email already in use.</p>
+  </div>
+
+  <div class="mt-5">
+    <label for="password" class="mb-2 block text-sm font-medium">Password</label>
+    <div class="relative">
+      <input id="password" type="password" autocomplete="new-password" placeholder="Create a password" class="h-12 w-full rounded-lg border border-navy bg-white pl-4 pr-16 text-base text-navy outline-none focus:ring-2 focus:ring-brand/40" />
+      <button type="button" id="togglePassword" class="absolute inset-y-0 cursor-pointer right-4 text-xs font-semibold text-brand hover:underline">Show</button>
+    </div>
+  </div>
+
+  <div class="mt-5">
+    <label for="confirmPassword" class="mb-2 block text-sm font-medium">Confirm password</label>
+    <div class="relative">
+      <input id="confirmPassword" type="password" autocomplete="new-password" placeholder="Repeat your password" class="h-12 w-full rounded-lg border border-navy bg-white pl-4 pr-16 text-base text-navy outline-none focus:ring-2 focus:ring-brand/40" />
+      <button type="button" id="toggleConfirm" class="absolute inset-y-0 cursor-pointer right-4 text-xs font-semibold text-brand hover:underline">Show</button>
+    </div>
+    <!-- TODO: password match check -->
+    <p id="error" class="mt-2 hidden text-sm text-red-600">Passwords do not match.</p>
+  </div>
+
+  <!-- TODO: Create account button -->
+  <button type="submit" class="mt-5 h-12 w-full rounded-lg bg-brand text-base font-semibold text-white transition hover:bg-brand/90 hover:ring-2 hover:ring-brand/50">Create account</button>
+</form>
+
+<p class="mt-6 text-center text-sm text-navy">
+  Already have an account ?
+  <a id="signInForm" href="#" class="ml-1 font-semibold text-brand hover:underline">Sign In</a>
+</p>
