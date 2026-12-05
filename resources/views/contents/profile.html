@@ -1,0 +1,105 @@
+<body class="h-screen">
+  <section class="h-full flex flex-col min-h-0">
+    <div class="grid grid-cols-8 shrink-0">
+      <div class="col-span-7">
+        <h1 class="text-2xl text-new-black font-semibold text-start">Your profile</h1>
+        <p class="text-dark-blue text-xs">Manage your personal information and account security.</p>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-12 grid-rows-1 py-4 flex-1 min-h-0 gap-4">
+      <div class="col-span-8 flex flex-col min-h-0">
+        <!-- Personal information -->
+        <div class="bg-base-primary rounded-2xl border-dark-blue border-2 p-6 text-dark-blue text-xs flex flex-col min-h-0 overflow-y-auto">
+          <p class="text-sm font-bold text-new-black">Personal information</p>
+          <p class="text-xs mt-1 mb-2">Update the name, email address, and photo associated with your account.</p>
+
+          <div class="flex items-center justify-between pt-2 pb-4">
+            <div class="flex items-center gap-3">
+              <!-- TODO: Profile photo -->
+              <img src="https://picsum.photos/200" alt="Profile photo" class="object-cover rounded-lg size-16" />
+              <div class="flex-col">
+                <p class="font-bold text-new-black text-sm">Profile photo</p>
+                <p class="text-xs mt-1">Use a JPG or PNG up to 5 MB.</p>
+              </div>
+            </div>
+
+            <!-- TODO: Implement change photo functionality -->
+            <button type="button" id="changePhoto" class="rounded-lg border-2 border-dark-blue bg-white px-4 py-2 text-sm font-semibold text-dark-blue cursor-pointer hover:bg-highlight">Change photo</button>
+          </div>
+
+          <hr class="border-t-2 border-dark-blue" />
+
+          <form id="profileForm" class="flex flex-col" onsubmit="event.preventDefault()">
+            <div class="grid grid-cols-12 gap-4 pt-4">
+              <div class="col-span-6">
+                <label for="fullName" class="block font-bold text-new-black"> Full name </label>
+                <input id="fullName" type="text" autocomplete="name" value="John Doe" class="w-full px-2 py-2 my-1 rounded-lg border-2 border-dark-blue bg-white text-sm text-new-black outline-none focus:ring-2 focus:ring-icon/40" />
+              </div>
+              <div class="col-span-6">
+                <label for="email" class="block font-bold text-new-black"> Email address </label>
+                <input id="email" type="email" autocomplete="email" value="john.doe@example.com" class="w-full px-2 py-2 my-1 rounded-lg border-2 border-dark-blue bg-white text-sm text-new-black outline-none focus:ring-2 focus:ring-icon/40" />
+              </div>
+            </div>
+
+            <hr class="border-t-2 border-dark-blue mt-4" />
+
+            <div class="flex items-center justify-end gap-2 pt-4">
+              <!-- TODO: Implement cancel changes functionality -->
+              <button type="button" id="cancelChanges" class="rounded-lg border-2 border-dark-blue bg-white px-4 py-2 text-sm font-semibold text-dark-blue cursor-pointer hover:bg-highlight">Cancel</button>
+              <button type="submit" class="rounded-lg bg-icon px-4 py-2 text-sm font-semibold text-base-primary cursor-pointer hover:bg-new-black hover:text-white">Save changes</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Security -->
+        <div class="bg-base-primary rounded-2xl border-dark-blue border-2 mt-4 p-6 text-dark-blue text-xs flex flex-col min-h-0 overflow-y-auto">
+          <p class="text-sm font-bold text-new-black">Security</p>
+          <p class="text-xs mt-1 mb-2">Manage how you sign in to POTOKUH.</p>
+
+          <div class="flex items-center justify-between pt-2 pb-4">
+            <div class="flex-col">
+              <p class="font-bold text-new-black text-sm">Password</p>
+              <p class="text-xs mt-1">Choose a strong password you don’t use elsewhere.</p>
+            </div>
+
+            <!-- TODO: Implement change password functionality -->
+            <button type="button" id="changePassword" class="rounded-lg border-2 border-dark-blue bg-white px-4 py-2 text-sm font-semibold text-dark-blue cursor-pointer hover:bg-highlight">Change password</button>
+          </div>
+
+          <hr class="border-t-2 border-dark-blue" />
+
+          <div class="flex items-center justify-between pt-4">
+            <div class="flex-col">
+              <p class="font-bold text-new-black text-sm">Your session</p>
+              <p class="text-xs mt-1">Sign out of POTOKUH on this device.</p>
+            </div>
+
+            <!-- TODO: Implement sign out functionality -->
+            <button type="button" id="signOut" class="rounded-lg border-2 border-dark-blue bg-white px-4 py-2 text-sm font-semibold text-dark-blue cursor-pointer hover:bg-highlight">Sign out</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-span-4 self-start max-h-full min-h-0 overflow-y-auto bg-base-primary rounded-2xl border-dark-blue border-2 p-6 text-dark-blue text-xs flex flex-col">
+        <p class="text-sm font-bold text-new-black">Your storage</p>
+        <p class="text-xs mt-1 mb-2">Storage used by images in your workspace.</p>
+
+        <!-- TODO: Storage Bar -->
+        <div class="flex items-center justify-between pt-1 mb-1">
+          <p class="font-bold text-new-black text-xs">2.4 GB of 10 GB used</p>
+          <p class="inline-flex text-icon">24%</p>
+        </div>
+
+        <div class="h-1.5 w-full rounded-full bg-emptybar">
+          <div class="h-1.5 rounded-full bg-icon" style="width: 24%"></div>
+        </div>
+
+        <hr class="border-t-2 border-dark-blue mt-4" />
+
+        <!-- TODO: Go to storage button -->
+        <a id="storageSetting" class="text-icon font-semibold pt-4 hover:underline"> Manage storage ↗ </a>
+      </div>
+    </div>
+  </section>
+</body>
