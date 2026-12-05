@@ -5,10 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <!-- Custom Theme Palette -->
     <style type="text/tailwindcss">
       @theme {
@@ -26,26 +23,32 @@
       }
     </style>
   </head>
+
   <body>
     <div class="grid grid-cols-8 h-screen">
-      <div
-        class="col-span-1 p-4 bg-base-primary border-2 border-border h-full min-h-0"
-      >
+      <!-- Sidebar -->
+      <div class="col-span-1 p-4 bg-base-primary border-2 border-border h-full min-h-0">
         <aside id="sidebar" class="h-full"></aside>
       </div>
+
       <div class="col-span-7 bg-base-secondary flex flex-col min-h-0">
-        <header>
-          <h1
-            class="px-10 py-6 text-sm bg-base-primary text-dark-blue font-semibold"
-          >
-            Workspace
-          </h1>
+        <!-- Header -->
+        <header class="flex items-center gap-2 bg-base-primary px-10 py-6 text-sm text-dark-blue">
+          <h1 class="font-semibold">Workspace</h1>
+          <!-- Breadcrumbs -->
+          <nav aria-label="Breadcrumb">
+            <ol id="breadcrumbs" class="flex items-center gap-2"></ol>
+          </nav>
         </header>
+
+        <!-- Content Area -->
         <main id="content" class="p-10 flex-1 min-h-0"></main>
       </div>
     </div>
 
     <script src="scripts/index.js"></script>
     <script src="scripts/gallery.js"></script>
+    <script src="scripts/sidebar.js"></script>
+    <script src="scripts/header.js"></script>
   </body>
 </html>
