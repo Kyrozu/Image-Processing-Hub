@@ -8,9 +8,9 @@
     </div>
 
     <div class="grid grid-cols-12 grid-rows-1 py-4 flex-1 min-h-0 gap-4">
-      <div class="col-span-8 flex flex-col min-h-0">
+      <div class="col-span-8 flex flex-col">
         <!-- Personal information -->
-        <div class="bg-base-primary rounded-2xl border-dark-blue border-2 p-6 text-dark-blue text-xs flex flex-col min-h-0 overflow-y-auto">
+        <div class="bg-base-primary h-full rounded-2xl border-dark-blue border-2 p-6 text-dark-blue text-xs flex flex-col min-h-0 overflow-y-auto">
           <p class="text-sm font-bold text-new-black">Personal information</p>
           <p class="text-xs mt-1 mb-2">Update the name, email address, and photo associated with your account.</p>
 
@@ -51,9 +51,31 @@
             </div>
           </form>
         </div>
+      </div>
+
+      <div class="col-span-4 flex flex-col min-h-0">
+        <div class="bg-base-primary rounded-2xl border-dark-blue border-2 p-6 text-dark-blue text-xs flex flex-col min-h-0 overflow-y-auto">
+          <p class="text-sm font-bold text-new-black">Your storage</p>
+          <p class="text-xs mt-1 mb-2">Storage used by images in your workspace.</p>
+
+          <!-- TODO: Storage Bar -->
+          <div class="flex items-center justify-between pt-1 mb-1">
+            <p class="font-bold text-new-black text-xs">2.4 GB of 10 GB used</p>
+            <p class="inline-flex text-icon">24%</p>
+          </div>
+
+          <div class="h-1.5 w-full rounded-full bg-emptybar">
+            <div class="h-1.5 rounded-full bg-icon" style="width: 24%"></div>
+          </div>
+
+          <hr class="border-t-2 border-dark-blue mt-4" />
+
+          <!-- TODO: Go to storage button -->
+          <a id="storageSetting" class="text-icon font-semibold pt-4 hover:underline"> Manage storage ↗ </a>
+        </div>
 
         <!-- Security -->
-        <div class="bg-base-primary rounded-2xl border-dark-blue border-2 mt-4 p-6 text-dark-blue text-xs flex flex-col min-h-0 overflow-y-auto">
+        <div class="bg-base-primary h-full rounded-2xl border-dark-blue border-2 mt-4 p-6 text-dark-blue text-xs flex flex-col min-h-0 overflow-y-auto">
           <p class="text-sm font-bold text-new-black">Security</p>
           <p class="text-xs mt-1 mb-2">Manage how you sign in to POTOKUH.</p>
 
@@ -79,26 +101,6 @@
             <button type="button" id="signOut" class="rounded-lg border-2 border-dark-blue bg-white px-4 py-2 text-sm font-semibold text-dark-blue cursor-pointer hover:bg-highlight">Sign out</button>
           </div>
         </div>
-      </div>
-
-      <div class="col-span-4 self-start max-h-full min-h-0 overflow-y-auto bg-base-primary rounded-2xl border-dark-blue border-2 p-6 text-dark-blue text-xs flex flex-col">
-        <p class="text-sm font-bold text-new-black">Your storage</p>
-        <p class="text-xs mt-1 mb-2">Storage used by images in your workspace.</p>
-
-        <!-- TODO: Storage Bar -->
-        <div class="flex items-center justify-between pt-1 mb-1">
-          <p class="font-bold text-new-black text-xs">2.4 GB of 10 GB used</p>
-          <p class="inline-flex text-icon">24%</p>
-        </div>
-
-        <div class="h-1.5 w-full rounded-full bg-emptybar">
-          <div class="h-1.5 rounded-full bg-icon" style="width: 24%"></div>
-        </div>
-
-        <hr class="border-t-2 border-dark-blue mt-4" />
-
-        <!-- TODO: Go to storage button -->
-        <a id="storageSetting" class="text-icon font-semibold pt-4 hover:underline"> Manage storage ↗ </a>
       </div>
     </div>
   </section>
