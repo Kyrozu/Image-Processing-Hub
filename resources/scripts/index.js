@@ -26,8 +26,14 @@ function loadPage(page) {
     })
     .then(function (response_text) {
       document.getElementById("content").innerHTML = response_text;
+
+      // jalankan script khusus halaman setelah HTML-nya masuk
+      if (page.includes("gallery") && typeof loadGallery === "function") {
+        loadGallery();
+      }
     })
     .catch(function (error) {
+      console.error(error);
       document.getElementById("content").innerHTML = "<p>Page not found.</p>";
     });
 }
